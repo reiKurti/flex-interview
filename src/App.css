@@ -1,0 +1,49 @@
+.main{
+  width: 100vw;
+  height: 100vh;
+  background-color: #F4F5F6;
+}
+
+.top-bar{
+  width: 100vw;
+  height: 10vh;
+  margin: 10px;
+  border-radius: 16px;
+  background-color: white;
+  display: flex;
+  gap: 10px;
+}
+
+.on-road{
+  flex: 1;
+  background-color: #ECDE7C;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.completed{
+  flex:1;
+  background-color: #7AC14D;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.on-hold{
+  flex: 1;
+  background-color: #FE4C4A;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-content{
+  font-family: sans-serif;
+  font-weight: 600;
+  font-size: 30px;
+  color: white;
+}
